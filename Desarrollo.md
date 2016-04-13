@@ -22,3 +22,7 @@ Una vez importados los dos proyectos es necesario importar el proyecto de la lib
 
 ## Android Studio
 
+# Corridas de puebas
+Para instalar y ejecutar la aplicacion en un telefono es necesario contar con las librerias de opencv salvo que se utilice una version con las librerias estaticas. 
+La libreria de opencv es necesario instalar opencv manager
+
