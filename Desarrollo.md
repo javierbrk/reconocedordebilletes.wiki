@@ -27,13 +27,13 @@ Una vez importados los dos proyectos es necesario importar el proyecto de la lib
 Para importar el proyecto usando Android Studio se pueden seguir los siguientes pasos:
 
  * Descargar [Android Studio](http://developer.android.com/intl/es/sdk/index.html)
- * Una vez instalado, importar el proyecto haciendo click en "Import project (Eclipse ADT, Gradle, etc.)
- * En la siguiente pantalla, seleccionar el directorio ../Recon-J
+ * Una vez instalado, importar el proyecto haciendo click en **Import project (Eclipse ADT, Gradle, etc.)**
+ * En la siguiente pantalla, seleccionar el directorio **../Recon-J**
  * Luego, seleccionar el directorio donde se va a importar el codigo. 
-   Para evitar tener dos copias del codigo fuente y poder trabajar con normalidad sin tener que mover archivos de un lugar a otro para poder commitear, seleccionamos el mismo directorio donde se hizo git pull, es decir ../Recon-J
+   Para evitar tener dos copias del codigo fuente y poder trabajar con normalidad sin tener que mover archivos de un lugar a otro para poder commitear, seleccionamos el mismo directorio donde se hizo git clone, es decir **../Recon-J**
  * El instalador va a decir que el directorio ya existe, que no está vacío y que ciertos datos se pueden sobrescribir.
    Seleccionamos **Yes** para continuar.
- * En la pantalla siguiente **desmarcamos** todas las opciones opciones y hacemos click en Finish.
+ * En la pantalla siguiente **desmarcamos** todas las opciones opciones y hacemos click en **Finish.**
    
 
 # Corridas de puebas
