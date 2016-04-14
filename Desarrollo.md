@@ -6,21 +6,22 @@ El desarrollo de la aplicacion y las contribuciones se manejaran mediante el esq
 [Syncing a fork](https://help.github.com/articles/syncing-a-fork/)
 
 
-#Herramientas de desarrollo y su configuracion
+#Herramientas de desarrollo y su configuración
+Existen dos alternativas para el desarrollo, una es utilizando eclipse, y la otra es utilizando Android Studio.
 
 ## Eclipse
-La fomra mas directa de obtener todas las herramientas instaladas es mediante un instalador de NVIDIA. 
+La forma mas directa de obtener todas las herramientas instaladas es mediante un instalador de NVIDIA. 
 [codeworks-android](https://developer.nvidia.com/codeworks-android)
 
-### Instalacion de herramientas de desarrollo
+### Instalación de herramientas de desarrollo
 Es indispensable instalar:
-Android 4.0.3 
-Eclipse
-OpenCV2.4
+* Android 4.0.3 
+* Eclipse
+* OpenCV2.4
 
 ### Importar proyectos y vincularlos
 Una vez instalado es necesario importar los proyectos desde el repositorio local del proyecto.
-Una vez importados los dos proyectos es necesario importar el proyecto de la libreria de opencv. Para que el proyecto compile debe cambiar las propiedades del proyecto ReconJ para agregar una referencia a la libreria de opencv.
+Una vez importados los dos proyectos es necesario importar el proyecto de la librería de opencv. Para que el proyecto compile debe cambiar las propiedades del proyecto ReconJ para agregar una referencia a la libreria de opencv.
 
 
 ## Android Studio
