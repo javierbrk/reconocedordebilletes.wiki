@@ -3,6 +3,9 @@ El desarrollo de la aplicacion y las contribuciones se manejaran mediante el esq
 
 [fork a repo](https://help.github.com/articles/fork-a-repo/)
 
+[Syncing a fork](https://help.github.com/articles/syncing-a-fork/)
+
+
 #Herramientas de desarrollo y su configuracion
 
 ## Eclipse
