@@ -28,7 +28,14 @@ Para importar el proyecto usando Android Studio se pueden seguir los siguientes 
 
  * Descargar [Android Studio](http://developer.android.com/intl/es/sdk/index.html)
  * Una vez instalado, importar el proyecto haciendo click en "Import project (Eclipse ADT, Gradle, etc.)
-    
+ * En la siguiente pantalla, seleccionar el directorio ../Recon-J
+ * Luego, seleccionar el directorio donde se va a importar el codigo. 
+   Para evitar tener dos copias del codigo fuente y poder trabajar con normalidad sin tener que mover archivos de un lugar a otro para poder commitear, seleccionamos el mismo directorio donde se hizo git pull, es decir ../Recon-J
+ * El instalador va a decir que el directorio ya existe, que no está vacío y que ciertos datos se pueden sobrescribir.
+   Seleccionamos **Yes** para continuar.
+ * En la pantalla siguiente **desmarcamos** todas las opciones opciones y hacemos click en Finish.
+   
+
 # Corridas de puebas
 Para instalar y ejecutar la aplicacion en un telefono es necesario contar con las librerias de opencv salvo que se utilice una version con las librerias estaticas. 
 La libreria de opencv es necesario instalar opencv manager
