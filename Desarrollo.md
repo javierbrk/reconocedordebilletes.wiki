@@ -5,6 +5,8 @@ El desarrollo de la aplicacion y las contribuciones se manejaran mediante el esq
 
 [Syncing a fork](https://help.github.com/articles/syncing-a-fork/)
 
+En el siguiente [tutorial](https://github.com/javierbrk/reconocedordebilletes/wiki/Tutorial-Fork-y-Sincronizacion)podrán ver un ejemplo completo de como hacer todo esto para el repo de los billetes.
+
 
 #Herramientas de desarrollo y su configuración
 Existen dos alternativas para el desarrollo, una es utilizando eclipse, y la otra es utilizando Android Studio.
