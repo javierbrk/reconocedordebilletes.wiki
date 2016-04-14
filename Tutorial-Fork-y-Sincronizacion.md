@@ -1,26 +1,30 @@
 Hacer Fork desde la pagina de Github. Esto nos crea una copia del poyecto en nuestra cuenta de usuario de Github.
 Para crear una copia local en nuestra pc clonamos el Fork creado, para esto seguir estos pasos:
 
-    moto@ignacio-Satellite-L505:~/GitRepos/$ git clone https://github.com//nanomoretti/reconocedordebilletes
-    moto@ignacio-Satellite-L505:~/GitRepos/$ cd reconocedordebilletes 
+    moto@-:~/GitRepos/$ git clone https://github.com//nanomoretti/reconocedordebilletes
+    moto@-:~/GitRepos/$ cd reconocedordebilletes 
 
 Ver los repositorios remotos agregados en nuestra copia de trabajo
-    moto@ignacio-Satellite-L505:~/GitRepos/reconocedordebilletes$ git remote -v
+    
+    moto@-:~/GitRepos/reconocedordebilletes$ git remote -v
     origin	https://github.com/nanomoretti/reconocedordebilletes.git (fetch)
     origin	https://github.com/nanomoretti/reconocedordebilletes.git (push)
 
 Agregar el repositorio original de Javier
-    moto@ignacio-Satellite-L505:~/GitRepos/reconocedordebilletes$ git remote add upstream https://github.com/javierbrk/reconocedordebilletes.git
+    
+    moto@-:~/GitRepos/reconocedordebilletes$ git remote add upstream https://github.com/javierbrk/reconocedordebilletes.git
 
 Confirmar que se agrego 
-    moto@ignacio-Satellite-L505:~/GitRepos/reconocedordebilletes$ git remote -v
+    
+    moto@-:~/GitRepos/reconocedordebilletes$ git remote -v
     origin	https://github.com/nanomoretti/reconocedordebilletes.git (fetch)
     origin	https://github.com/nanomoretti/reconocedordebilletes.git (push)
     upstream	https://github.com/javierbrk/reconocedordebilletes.git (fetch)
     upstream	https://github.com/javierbrk/reconocedordebilletes.git (push)
 
 Traer los ultimos cambios del repo original
-    moto@ignacio-Satellite-L505:~/GitRepos/reconocedordebilletes$ git fetch upstream 
+    
+    moto@-:~/GitRepos/reconocedordebilletes$ git fetch upstream 
 
     remote: Counting objects: 27, done.
 
@@ -38,14 +42,16 @@ Traer los ultimos cambios del repo original
 
 
 Posicionarse en el master local
-    moto@ignacio-Satellite-L505:~/GitRepos/reconocedordebilletes$ git checkout master 
+    
+    moto@-:~/GitRepos/reconocedordebilletes$ git checkout master 
 
     Ya está en «master»
 
     Your branch is up-to-date with 'origin/master'.
 
 Hacer merge del master local con el repo que agregamos 
-    moto@ignacio-Satellite-L505:~/GitRepos/reconocedordebilletes$ git merge upstream/master 
+    
+    moto@-:~/GitRepos/reconocedordebilletes$ git merge upstream/master 
 
     Updating 21863e9..58a3e5b
 
@@ -76,7 +82,8 @@ Hacer merge del master local con el repo que agregamos
     create mode 100644 ReconTest/.gitignore
 
 Ver el status de nuestro repo
-    moto@ignacio-Satellite-L505:~/GitRepos/reconocedordebilletes$ git status 
+    
+    moto@-:~/GitRepos/reconocedordebilletes$ git status 
 
     En la rama master
 
@@ -88,11 +95,13 @@ Ver el status de nuestro repo
     nothing to commit, working directory clean
  
 Ahora modificamos un archivo y realizamos un add y commit para agregarlo a la copia local
-    moto@ignacio-Satellite-L505:~/GitRepos/reconocedordebilletes$ git add README.md 
-    moto@ignacio-Satellite-L505:~/GitRepos/reconocedordebilletes$ git commit -m "modificacion de prueba"
+    
+    moto@-:~/GitRepos/reconocedordebilletes$ git add README.md 
+    moto@-:~/GitRepos/reconocedordebilletes$ git commit -m "modificacion de prueba"
 
 Subimos los cambios al repo personal de Github
-    moto@ignacio-Satellite-L505:~/GitRepos/reconocedordebilletes$ git push
+    
+    moto@-:~/GitRepos/reconocedordebilletes$ git push
     Username for 'https://github.com': nanomorettiunc@gmail.com
 
     Password for 'https://nanomorettiunc@gmail.com@github.com': 
