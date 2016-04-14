@@ -24,8 +24,11 @@ Una vez importados los dos proyectos es necesario importar el proyecto de la lib
 
 
 ## Android Studio
+Para importar el proyecto usando Android Studio se pueden seguir los siguientes pasos:
 
+ * Descargar [Android Studio](http://developer.android.com/intl/es/sdk/index.html)
+ * Una vez instalado, importar el proyecto haciendo click en "Import project (Eclipse ADT, Gradle, etc.)
+    
 # Corridas de puebas
 Para instalar y ejecutar la aplicacion en un telefono es necesario contar con las librerias de opencv salvo que se utilice una version con las librerias estaticas. 
 La libreria de opencv es necesario instalar opencv manager
-
