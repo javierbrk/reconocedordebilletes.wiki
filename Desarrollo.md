@@ -37,8 +37,22 @@ Para importar el proyecto usando Android Studio se pueden seguir los siguientes 
  * El instalador va a decir que el directorio ya existe, que no está vacío y que ciertos datos se pueden sobrescribir.
    Seleccionamos **Yes** para continuar.
  * En la pantalla siguiente **desmarcamos** todas las opciones opciones y hacemos click en **Finish.**
-   
+ 
+ ### Importar OpenCV como Android SDK module en Android Studio.
+    * Para importar OpenCV SDK como modulo en el proyecto, ir a File>New>Import Module
+      Luego, colocar el path donde está tu OpenCV (e.g. ..\OpenCV-android-sdk\sdk\java)
+    * Precione Next y Finish.
+    * Ahora necesitamos corregir la asociacion con opencv.
+    * Ir a File>Project Structure.
+      Cuando se abra la ventana, debajo de Modules, seleccione app.
+      Click Dependencies.
+      Click +.
+      Seleccione Module Dependencies.
+      Seleccione :openCVLibrary300.
+      Presione Ok and Ok.
 
+Despues de unos segundos, las librerias seran asociadas con el projecto.
+ 
 # Corridas de puebas
 Para instalar y ejecutar la aplicación en un teléfono es necesario contar con las librerías de opencv salvo que se utilice una versión con las librerías estáticas. 
 La librería de opencv es necesario instalar opencv manager
