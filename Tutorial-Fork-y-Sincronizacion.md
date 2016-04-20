@@ -1,7 +1,7 @@
 Hacer Fork desde la pagina de Github. Esto nos crea una copia del poyecto en nuestra cuenta de usuario de Github.
 Para crear una copia local en nuestra pc clonamos el Fork creado, para esto seguir estos pasos:
 
-    moto@-:~/GitRepos/$ git clone https://github.com//nanomoretti/reconocedordebilletes
+    moto@-:~/GitRepos/$ git clone https://github.com/nanomoretti/reconocedordebilletes
     moto@-:~/GitRepos/$ cd reconocedordebilletes 
 
 Ver los repositorios remotos agregados en nuestra copia de trabajo
