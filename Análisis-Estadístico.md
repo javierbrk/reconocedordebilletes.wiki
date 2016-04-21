@@ -161,12 +161,12 @@ Para poder tener una valoración general de la aplicación se procedio a sumar t
 <tr>
   <td>Encontró billete</td>
   <td>84</td>
-  <td>47</td>
+  <td>5</td>
 </tr>
  
 <tr>
   <td>No encontró billete</td>
-  <td>5</td>
+  <td>47</td>
   <td>656</td>
 </tr>
 </table> 
