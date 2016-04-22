@@ -1,5 +1,3 @@
-# Home
-
 # Análisis Estadístico
 Contiene las estadísticas de las ultimas corridas de prueba para analizar el rendimiento de la aplicación, también sirve para validar los cambios. 
 
