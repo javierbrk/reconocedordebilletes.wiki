@@ -31,7 +31,11 @@ Para importar el proyecto usando Android Studio se pueden seguir los siguientes 
 
  * Descargar [Android Studio](http://developer.android.com/intl/es/sdk/index.html)
  * Descargar [Opencv 2.4](https://sourceforge.net/projects/opencvlibrary/files/opencv-android/2.4.9/OpenCV-2.4.9-android-sdk.zip/download) y descomprimir.
- * Importar el proyecto haciendo click en **Import project (Eclipse ADT, Gradle, etc.)**. En la siguiente pantalla, seleccionar el directorio de extracción (e.g. ..\OpenCV-android-sdk\sdk\java) Esto convertirá la librería a un proyecto Android Studio.
+ * Importar la librería haciendo click en **Import project (Eclipse ADT, Gradle, etc.)**. En la siguiente pantalla, seleccionar el directorio de extracción (e.g. ..\OpenCV-android-sdk\sdk\java) Esto convertirá la librería a un proyecto Android Studio.
+
+ * Editar el archivo project.settings del proyecto y comentar la línea "android.library.reference" agregando un símbolo numeral al comienzo de la fila
+
+    ``# android.library.reference.1=../../../NVPACK/OpenCV-2.4.8.2-Tegra-sdk/sdk/java
 
  * Importar el proyecto clonado haciendo click en **Import project (Eclipse ADT, Gradle, etc.)**
  * En la siguiente pantalla, seleccionar el directorio **../Recon-J**
@@ -40,9 +44,8 @@ Para importar el proyecto usando Android Studio se pueden seguir los siguientes 
  * El instalador va a decir que el directorio ya existe, que no está vacío y que ciertos datos se pueden sobrescribir.
    Seleccionamos **Yes** para continuar.
  * En la pantalla siguiente **desmarcamos** todas las opciones opciones y hacemos click en **Finish.**
- 
- ### Importar OpenCV como Android SDK module en Android Studio.
-    
+ * En caso de ser necesario el instalador le solicitara que instale nuevos sdk para las versiones solicitadas por la aplicación.
+ * Importar OpenCV como Android SDK module en Android Studio.
     * Para importar OpenCV SDK como modulo en el proyecto, ir a File>New>Import Module
       Luego, colocar el path donde está tu OpenCV (e.g. ..\OpenCV-android-sdk\sdk\java)
     * Presione Next y Finish.
