@@ -18,8 +18,8 @@ La forma mas directa de obtener todas las herramientas instaladas es mediante un
 ### Instalación de herramientas de desarrollo
 Es indispensable instalar:
 * Android 4.0.3 
-* Eclipse
-* OpenCV2.4
+* Eclipse/Android Studio
+* OpenCV 2.4.x
 
 ### Importar proyectos y vincularlos
 Una vez instalado es necesario importar los proyectos desde el repositorio local del proyecto.
