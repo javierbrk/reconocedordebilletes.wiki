@@ -30,7 +30,10 @@ Una vez importados los dos proyectos es necesario importar el proyecto de la lib
 Para importar el proyecto usando Android Studio se pueden seguir los siguientes pasos:
 
  * Descargar [Android Studio](http://developer.android.com/intl/es/sdk/index.html)
- * Una vez instalado, importar el proyecto haciendo click en **Import project (Eclipse ADT, Gradle, etc.)**
+ * Descargar [Opencv 2.4](https://sourceforge.net/projects/opencvlibrary/files/opencv-android/2.4.9/OpenCV-2.4.9-android-sdk.zip/download) y descomprimir.
+ * Importar el proyecto haciendo click en **Import project (Eclipse ADT, Gradle, etc.)**. En la siguiente pantalla, seleccionar el directorio de extracción (e.g. ..\OpenCV-android-sdk\sdk\java) Esto convertirá la librería a un proyecto Android Studio.
+
+ * Importar el proyecto clonado haciendo click en **Import project (Eclipse ADT, Gradle, etc.)**
  * En la siguiente pantalla, seleccionar el directorio **../Recon-J**
  * Luego, seleccionar el directorio donde se va a importar el código. 
    Para evitar tener dos copias del código fuente y poder trabajar con normalidad sin tener que mover archivos de un lugar a otro para poder commitear, seleccionamos el mismo directorio donde se hizo git clone, es decir **../Recon-J**
@@ -39,20 +42,21 @@ Para importar el proyecto usando Android Studio se pueden seguir los siguientes 
  * En la pantalla siguiente **desmarcamos** todas las opciones opciones y hacemos click en **Finish.**
  
  ### Importar OpenCV como Android SDK module en Android Studio.
+    
     * Para importar OpenCV SDK como modulo en el proyecto, ir a File>New>Import Module
       Luego, colocar el path donde está tu OpenCV (e.g. ..\OpenCV-android-sdk\sdk\java)
-    * Precione Next y Finish.
-    * Ahora necesitamos corregir la asociacion con opencv.
+    * Presione Next y Finish.
+    * Ahora necesitamos corregir la asociación con opencv.
     * Ir a File>Project Structure.
       Cuando se abra la ventana, debajo de Modules, seleccione app.
       Click Dependencies.
       Click +.
       Seleccione Module Dependencies.
-      Seleccione :openCVLibrary300.
+      Seleccione :openCVLibrary2.4.9.
       Presione Ok and Ok.
 
-Despues de unos segundos, las librerias seran asociadas con el projecto.
+Después de unos segundos, las librerías serán asociadas con el proyecto.
  
-# Corridas de puebas
+# Corridas de pruebas
 Para instalar y ejecutar la aplicación en un teléfono es necesario contar con las librerías de opencv salvo que se utilice una versión con las librerías estáticas. 
 La librería de opencv es necesario instalar opencv manager
