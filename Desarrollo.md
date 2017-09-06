@@ -11,22 +11,31 @@ En el siguiente [tutorial](https://github.com/javierbrk/reconocedordebilletes/wi
 #Herramientas de desarrollo y su configuración
 Existen dos alternativas para el desarrollo, una es utilizando eclipse, y la otra es utilizando Android Studio.
 
-## Eclipse
+## Alternativa 1 : Eclipse
 La forma mas directa de obtener todas las herramientas instaladas es mediante un instalador de NVIDIA. 
-[codeworks-android](https://developer.nvidia.com/codeworks-android)
+[codeworks-android](https://developer.nvidia.com/codeworks-android). Esta es una herramienta que nos simplifica el proceso de instalación y configuración de todas las herramientas necesarias para trabajar. 
+
+* Una vez descargado el instalador ejecutarlo, 
+* Presionar siguiente dos veces y seleccionar las carpetas donde descargara los instaladores individuales de cada herramienta.
+* Esperar a que cargue la lista de paquetes a instalar.
+* En la pestaña superior izquierda seleccionar la versión "CodeWorks for Android R4u1" esta es la ultima versión que incorpora el paquete de opencv.
 
 ### Instalación de herramientas de desarrollo
 Es indispensable instalar:
+* Android SDK (Completo)
 * Android 4.0.3 
-* Eclipse/Android Studio
-* OpenCV 2.4.x
+    * SDK plataform
+    * ARM EABI v7 System Image
+* Android Toolchain (Completo)
+* Middleware/API
+    * OpenCV
 
 ### Importar proyectos y vincularlos
 Una vez instalado es necesario importar los proyectos desde el repositorio local del proyecto.
 Una vez importados los dos proyectos es necesario importar el proyecto de la librería de opencv. Para que el proyecto compile debe cambiar las propiedades del proyecto ReconJ para agregar una referencia a la librería de opencv.
 
 
-## Android Studio
+## Alternativa 2 : Android Studio
 Para importar el proyecto usando Android Studio se pueden seguir los siguientes pasos:
 
  * Descargar [Android Studio](http://developer.android.com/intl/es/sdk/index.html)
