@@ -22,13 +22,24 @@ La forma mas directa de obtener todas las herramientas instaladas es mediante un
 
 ### Instalación de herramientas de desarrollo
 Es indispensable instalar:
-* Android SDK (Completo)
+* Android SDK 
+    * Android SDK base
+    * Android Platform tools
+    * Android Build tools
 * Android 4.0.3 
     * SDK plataform
     * ARM EABI v7 System Image
-* Android Toolchain (Completo)
+* Android Toolchain
+    * Android DNK
+    * Eclipse
+    * ADT
+    * Apache ant 
+    * Gradle
 * Middleware/API
     * OpenCV
+
+Haga clic para cada opción en la columna "acction" correspondiente a cada opción y seleccione "install"
+Puede indicar que para los demás paquetes no realice ninguna opción (no action)
 
 ### Importar proyectos y vincularlos
 En la carpeta ../NVPACK/eclipse encontrará el binario del entorno de desarrollo. Una vez instalado es necesario importar la librería OPENCV al workspace. Para ello seleccione 
