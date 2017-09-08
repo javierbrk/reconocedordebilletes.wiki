@@ -31,8 +31,24 @@ Es indispensable instalar:
     * OpenCV
 
 ### Importar proyectos y vincularlos
-Una vez instalado es necesario importar los proyectos desde el repositorio local del proyecto.
-Una vez importados los dos proyectos es necesario importar el proyecto de la librería de opencv. Para que el proyecto compile debe cambiar las propiedades del proyecto ReconJ para agregar una referencia a la librería de opencv.
+En la carpeta ../NVPACK/eclipse encontrará el binario del entorno de desarrollo. Una vez instalado es necesario importar la librería OPENCV al workspace. Para ello seleccione 
+* File-> Import 
+* elija General-> Existing Android Project. 
+* Luego indique la url de la librería contemplando su directorio de instalación "/NVPACK/OpenCV-2.4.8.2-Tegra-sdk/sdk/java".
+
+Una vez importada la librería es necesario importar el proyecto desde la pagina de GIT. 
+Para ello: 
+* seleccione "File-> Import" 
+* elija "Git -> Projects From Git" 
+* "Clone URI" y a continuación ingrese la URI del proyecto "https://github.com/javierbrk"/reconocedordebilletes.git.
+* Seleccione la rama "master" 
+* Importe los dos proyectos "ReconJ" y "ReconTest"
+
+Para que el proyecto compile debe cambiar las propiedades del proyecto "ReconJ" para agregar una referencia a la librería Opencv.
+* Click derecho en el proyecto
+* Selecciones "Properties" y elija la opción "Android"
+* En la sección "Library" elimine el enlace viejo y agregue uno nuevo seleccionando la librería importada anteriormente.
+
 
 
 ## Alternativa 2 : Android Studio
