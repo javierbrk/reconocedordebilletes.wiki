@@ -120,7 +120,8 @@ Subimos los cambios al repo personal de Github
    
     21863e9..58a3e5b  master -> master
 
-Ahora necesitamos hacer un pull request para solicitar que se lleven los cambios al repo original de Javier
+Ahora necesitamos hacer un pull request para solicitar que se lleven los cambios al repo original de Javier.
+El Pull request se debe realizar desde el fork en el que se está trabajando. 
 
 
    
