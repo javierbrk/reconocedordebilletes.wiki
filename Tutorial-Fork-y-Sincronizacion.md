@@ -120,8 +120,11 @@ Subimos los cambios al repo personal de Github
    
     21863e9..58a3e5b  master -> master
 
-Ahora necesitamos hacer un pull request para solicitar que se lleven los cambios al repo original de Javier.
-El Pull request se debe realizar desde el fork en el que se está trabajando. 
+Ahora necesitamos hacer un Pull Request para solicitar que se lleven los cambios al repo original de Javier.
+
+El Pull Request se debe realizar desde el fork en el que estamos trabajando. Al haber agregado el repo original de Javier como repositorio remoto, la solicitud del Pull Request le llegará a él. 
+
+Dicho Pull Request se realiza desde la página, en la parte superior hacemos click en la solapa Pull Requests. Una vez dentro hacemos click en New Pull Request y seleccionaremos el base fork, el head fork y las ramas correspondientes a cada uno que contengan los cambios a comparar. 
 
 
    
