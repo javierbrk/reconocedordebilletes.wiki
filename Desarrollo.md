@@ -51,7 +51,7 @@ Una vez importada la librería es necesario importar el proyecto desde la pagina
 Para ello: 
 * seleccione "File-> Import" 
 * elija "Git -> Projects From Git" 
-* "Clone URI" y a continuación ingrese la URI del proyecto "https://github.com/javierbrk"/reconocedordebilletes.git.
+* "Clone URI" y a continuación ingrese la URI del proyecto "https://github.com/javierbrk/reconocedordebilletes.git".
 * Seleccione la rama "master" 
 * Importe los dos proyectos "ReconJ" y "ReconTest"
 
