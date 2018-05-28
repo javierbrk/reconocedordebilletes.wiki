@@ -66,7 +66,7 @@ Para que el proyecto compile debe cambiar las propiedades del proyecto "ReconJ" 
 Para importar el proyecto usando Android Studio se pueden seguir los siguientes pasos:
 
  * Descargar [Android Studio](http://developer.android.com/intl/es/sdk/index.html)
- * Descargar [Opencv 2.4](https://sourceforge.net/projects/opencvlibrary/files/opencv-android/2.4.9/OpenCV-2.4.9-android-sdk.zip/download) y descomprimir.
+ * Descargar [Opencv 2.4](https://sourceforge.net/projects/opencvlibrary/files/opencv-android/2.4.13/opencv-2.4.13.5-android-sdk.zip/download) y descomprimir.
  * Importar la librería haciendo click en **Import project (Eclipse ADT, Gradle, etc.)**. En la siguiente pantalla, seleccionar el directorio de extracción (e.g. ..\OpenCV-android-sdk\sdk\java) Esto convertirá la librería a un proyecto Android Studio.
 
  * Editar el archivo project.properties del proyecto y comentar la línea "android.library.reference" agregando un símbolo numeral al comienzo de la fila
