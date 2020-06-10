@@ -1,8 +1,15 @@
 # Pruebas
-Se construyo una base de pruebas con imágenes de billetes de distintas denominaciones, en total son 132 imagenes (11 por cada denominación). el proyecto de test se encuentra como un proyecto de JUnit en la carpeta de ReconTest del Repositorio. Una vez corrido este conjunto de pruebas los resultados fueron analizados estadísticamente recolectando los resultados obtenidos y esperados, para construir las matrices de confusión para cada billete. A continuación mostraremos estos resultados
+Para realizar las pruebas contamos con un proyecto JUnit en la carpeta ReconTest del repositorio. Basicamente, son 132 imagenes de billetes de distinta denominacion (11 por cada denominacion) para realizar las pruebas.
+
+Una vez ejecutado este conjunto, se debe analizar estadisticamente los resultados obtenidos y resultados esperados para construir las matrices de confusion para cada billete.
+
+A continuación describiremos las tablas de confusión para cada billete.
+
 
 ## Resultados
-A continuación describiremos las tablas de confusión para cada billete. La _**Sensibilidad**_ de la aplicación bajo este set de pruebas es la capacidad de detectar un billete específico cuando en la imagen se encuentra dicho billete. La _**Especificidad**_ es la capacidad de la aplicación de no detectar un billete específico cuando en la imagen no se encuentra dicho billete. 
+ La _**Sensibilidad**_ de la aplicación bajo este set de pruebas es la capacidad de detectar un billete específico cuando en la imagen se encuentra dicho billete. 
+ 
+ La _**Especificidad**_ es la capacidad de la aplicación de no detectar un billete específico cuando en la imagen no se encuentra dicho billete.
 ***
 <table>
 <tr>
